@@ -92,7 +92,7 @@ pip install pulp gurobipy pandas numpy matplotlib requests notebook
 jupyter notebook soguk_zincir.ipynb
 ```
 
-> Model boyutu Gurobi'nin ücretsiz sürümünün sınırları içindedir. Daha büyük senaryolar için akademik lisans gerekir: https://www.gurobi.com/academia/
+> Model, ücretsiz CPLEX sürümünün sınırları (1.000 değişken, 1.000 kısıt) içindedir.
 
 ## Proje Takvimi
 
