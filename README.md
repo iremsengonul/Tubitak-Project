@@ -75,7 +75,7 @@ Doğrusal hâli: $\min z$ öyle ki $w_i \, d_{ij} \, y_{ij} \leq z, \;\; \forall
 ## Kullanılan Teknolojiler
 
 - **Python**
-- **PuLP** (optimizasyon modelleme) ve **Gurobi** (çözücü)
+- **DOcplex** (optimizasyon modelleme) ve **IBM CPLEX** (çözücü)
 - **pandas**, **NumPy**, **Matplotlib** (veri işleme ve görselleştirme)
 - **OSRM** (ilçe ve hastaneler arası gerçek yol mesafeleri; erişilemezse kuş uçuşu × 1,20 kullanılır)
 
