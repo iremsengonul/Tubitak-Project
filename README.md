@@ -81,7 +81,7 @@ Doğrusal hâli: $\min z$ öyle ki $w_i \, d_{ij} \, y_{ij} \leq z, \;\; \forall
 
 ## Kurulum ve Çalıştırma
 
-Model, `soguk_zincir.ipynb` dosyasında yer almaktadır. GitHub'da dosyaya tıklayarak kodu ve sonuçları görüntüleyebilirsiniz.
+pip install cplex docplex pandas numpy matplotlib requests notebook
 
 **Çalıştırmak için en kolay yol (Google Colab):** colab.research.google.com → **GitHub** sekmesi → bu repo'yu seçin → **Çalışma zamanı → Tümünü çalıştır**. İlk hücre gerekli kütüphaneleri otomatik kurar.
 
