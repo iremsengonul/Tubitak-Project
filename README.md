@@ -81,7 +81,7 @@ Doğrusal hâli: $\min z$ öyle ki $w_i \, d_{ij} \, y_{ij} \leq z, \;\; \forall
 
 ## Kurulum ve Çalıştırma
 
-Model, `Soğuk_Zincir.ipynb` dosyasında yer almaktadır. GitHub'da dosyaya tıklayarak kodu ve sonuçları görüntüleyebilirsiniz.
+Model, `soğuk_zincir.ipynb` dosyasında yer almaktadır. GitHub'da dosyaya tıklayarak kodu ve sonuçları görüntüleyebilirsiniz.
 
 **Çalıştırmak için en kolay yol (Google Colab):** colab.research.google.com → **GitHub** sekmesi → bu repo'yu seçin → **Çalışma zamanı → Tümünü çalıştır**. İlk hücre gerekli kütüphaneleri otomatik kurar.
 
@@ -89,7 +89,7 @@ Model, `Soğuk_Zincir.ipynb` dosyasında yer almaktadır. GitHub'da dosyaya tık
 
 ```bash
 pip install cplex docplex pandas numpy matplotlib requests notebook
-jupyter notebook "Soğuk_Zincir.ipynb"
+jupyter notebook "soğuk_zincir.ipynb"
 ```
 
 > Model, ücretsiz CPLEX sürümünün sınırları (1.000 değişken, 1.000 kısıt) içindedir.
